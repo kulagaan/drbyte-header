@@ -2320,3 +2320,12 @@
   opacity:1;
   transform:translateX(-50%) translateY(0);
 }
+
+#drbyte-header-mount .menu,
+#drbyte-header-mount .menu *,
+#drbyte-header-mount .tablet-menu-link,
+#drbyte-header-mount .tablet-service-link,
+#drbyte-header-mount .tablet-menu-address,
+#drbyte-header-mount .tablet-menu-address a {
+  font-family: 'Raleway', Arial, sans-serif !important;
+}
